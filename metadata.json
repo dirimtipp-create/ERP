@@ -1,0 +1,6 @@
+{
+  "name": "Piyasa Pusulası",
+  "description": "Canlı web aramasıyla hisse araştırma, risk-pozisyon hesaplama ve sanal portföy simülasyonu sunan borsa karar destek ajanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
